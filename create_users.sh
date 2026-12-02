@@ -37,3 +37,6 @@ sudo cat /home/user3/homework/homework1
 
 echo " project completed"
 
+#EXTRA CREDIT 
+# Find all shell scripts in the current directory
+find . -type f -name "*.sh"
