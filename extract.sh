@@ -30,7 +30,7 @@ elif [[ "$ARCHIVE" == *.bz2 ]]; then
     echo "decompressing with bzip2"
 
 elif [[ "$ARCHIVE" == *.zip ]]; then
-    unzip "$ARCHIVE"
+    unzip s"$ARCHIVE"
     echo "decompressing with zip"
 
 elif [[ "$ARCHIVE" == *.tar ]]; then
