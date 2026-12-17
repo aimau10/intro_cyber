@@ -19,23 +19,23 @@ if [[ ! -f $HASH ]]; then
 fi
 
 if [[ "$ARCHIVE" == *.gz ]]; then
-    echo "decompressing with gzip"
+    echo "decompressed with gzip"
     gunzip -kf "$ARCHIVE"
 elif [[ "$ARCHIVE" == *.xz ]]; then
     unxz -k $ARCHIVE
-    echo "decompressing with xz"
+    echo "decompressed with xz"
 
 elif [[ "$ARCHIVE" == *.bz2 ]]; then
    bunzip2 -k $ARCHIVE
-    echo "decompressing with bzip2"
+    echo "decompressed with bzip2"
 
 elif [[ "$ARCHIVE" == *.zip ]]; then
     unzip s"$ARCHIVE"
-    echo "decompressing with zip"
+    echo "decompressed with zip"
 
 elif [[ "$ARCHIVE" == *.tar ]]; then
    tar -xf $ARCHIVE
-    echo "decompressing with tar"
+    echo "decompressed with tar"
 
 else
     echo "ERROR: invalid archive format: $ARCHIVE"

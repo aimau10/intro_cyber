@@ -21,23 +21,23 @@ md5sum "$FILE" > "$HASH"
 echo "MD5 hash computed successfully"
 
 if [[ "$COMPRESSION" == GZIP ]]; then
-    echo "compressing with gzip"
+    echo "compressed with gzip"
     gzip -k "$FILE"
 
 elif [[ "$COMPRESSION" == XZ ]]; then
-    echo "compressing with xz"
+    echo "compressed with xz"
     xz -k "$FILE"
 
 elif [[ "$COMPRESSION" == BZIP2 ]]; then
-    echo "compressing with bzip2"
+    echo "compressed with bzip2"
     bzip2 -k "$FILE"
 
 elif [[ "$COMPRESSION" == ZIP ]]; then
-    echo "compressing with zip"
+    echo "compressed with zip"
     zip "$ZIP" "$FILE"
 
 elif [[ "$COMPRESSION" == TAR ]]; then
-    echo "compressing with tar"
+    echo "compressed with tar"
     tar -cf "$ARCHIVE" "$FILE"
 
 else
